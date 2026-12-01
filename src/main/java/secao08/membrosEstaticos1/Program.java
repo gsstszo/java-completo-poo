@@ -16,5 +16,7 @@ public class Program {
         System.out.printf("Circumference: %.2f\n", Calculator.circumference(radius));
         System.out.printf("Volume: %.2f\n", Calculator.volume(radius));
         System.out.printf("PI value: %.4f\n", Calculator.PI);
+
+        sc.close();
     }
 }

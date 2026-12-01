@@ -1,0 +1,20 @@
+{
+    "Print line (NetBeans sout)": {
+        "scope": "java",
+        "prefix": "sout",
+        "body": [
+            "System.out.println(\"$1\");"
+        ],
+        "description": "Imprime uma linha no console (atalho estilo NetBeans)"
+    },
+    "Main method (NetBeans psvm)": {
+        "scope": "java",
+        "prefix": "psvm",
+        "body": [
+            "public static void main(String[] args) {",
+            "\t$0",
+            "}"
+        ],
+        "description": "Cria o método main (atalho estilo NetBeans)"
+    }
+}

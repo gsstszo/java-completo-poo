@@ -16,6 +16,8 @@ public class Program {
         rectangle.height = entrada.nextDouble();
 
         System.out.println(rectangle);
+
+        entrada.close();
     }
 
 }

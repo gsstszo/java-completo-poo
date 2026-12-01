@@ -1,4 +1,4 @@
-package secao08;
+package secao08.triangle;
 
 import java.util.Scanner;
 
@@ -32,5 +32,7 @@ public class ProblemaPOO {
         } else {
             System.out.println("Larger area: Y");
         }
+        entrada.close();
+
     }
 }

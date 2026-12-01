@@ -32,6 +32,8 @@ public class Program {
         student.grade3 = sc.nextDouble();
         
         System.out.println(student);
+
+        sc.close();
         
     }
 }
