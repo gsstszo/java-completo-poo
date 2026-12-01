@@ -31,7 +31,7 @@ public class MediaPares {
             System.out.println("Nenhum par");
         } else {
             media =  (double) soma / contarPares;
-            System.out.println("Media dos pares = " + media);
+            System.out.printf("Media dos pares = %.1f\n " + media);
 
         }
         sc.close();
