@@ -8,8 +8,8 @@ import secao10.listas.exercicio_treino_produtos.entities.*;;
 
 public class Program {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         Locale.setDefault(Locale.US);
+        Scanner sc = new Scanner(System.in);
 
         System.out.print("How many products would you like to register? ");
         int n = sc.nextInt();
@@ -29,13 +29,35 @@ public class Program {
             System.out.print("Price: ");
             Double price = sc.nextDouble();
 
-            Product prod = new Product(name, null, price);
+            Product prod = new Product(name, id, price);
 
             list.add(prod);
         }
 
         System.out.print("enter the ID of the product that will receive a discount ");
-        
+        int id = sc.nextInt();
+
+        Product productFound = list.stream().filter(x -> id == x.getId()).findFirst().orElse(null);
+        if (productFound == null) {
+            System.out.println("Product not found!");
+
+        } else {
+            System.out.println("enter the discount percentage");
+            double percentage = sc.nextDouble();
+            productFound.applyDiscount(percentage);
+        }
+
+        System.out.println("Remove products with a price above:");
+        double priceRemoveProducts = sc.nextDouble();
+
+        list.removeIf(x -> x.getPrice() > priceRemoveProducts);
+
+        for (Product product : list) {
+            System.out.println(product);
+
+        }
+
+        sc.close();
 
     }
 

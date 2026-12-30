@@ -37,9 +37,13 @@ public class Product {
         this.price = price;
     }
 
+    public void applyDiscount(double percentage){
+         price -= (price * percentage) / 100;
+    }
+
     @Override
     public String toString() {
-        return id + " - " + name + " - " + "R$ " + String.format(" %.2f", price);
+        return id + " - " + name + " - " + "R$ " + String.format("%.2f", price);
     }
  
 }
